@@ -9,128 +9,131 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<p class="concept">A design concept by Crescendo for Lorellin Hair &amp; Beauty. Booking links go to Lorellin’s real booking page.</p>
+<p class="concept">Design concept by Crescendo. Booking links go to Lorellin’s real booking page.</p>
 <header class="top">
   <a class="brand" href="index.html" aria-label="Lorellin, home">Lorellin</a>
-  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="styles.html">Styles</a><a href="prices.html" aria-current="page">Prices</a><a href="before-you-come.html">Before you come</a><a href="visit.html">Visit</a></nav>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="styles.html">Styles</a><a href="prices.html" aria-current="page">Prices</a><a href="before-you-come.html">Prep & care</a><a href="visit.html">Visit</a></nav>
   <a class="btn btn-sm top-book" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book now</a>
 </header>
 <main id="main">
 
-<section class="page-head"><h1>Prices</h1><p class="lead">Every service, with its price and how long you’ll be in the chair. A deposit of £5 to £30 may be needed to secure some appointments.</p></section>
-<section class="sec">
-  <label class="search"><span>Search the price list</span><input type="search" placeholder="Try ‘knotless’ or ‘retwist’" data-price-search></label>
-  <div class="price-cat" data-cat>
-    <h2>Braids &amp; protective styles</h2>
-    <div class="price-group" data-group>
-      <h3>Boho braids</h3>
+<section class="page-head ph-row"><div><h1>Prices</h1><p class="lead rv">Every Lorellin service with its price and time in the chair. Some appointments need a £5 to £30 deposit.</p></div><div class="ph-pics" aria-hidden="true"><span><img src="img/knotless-red-highlight.webp" alt="" loading="lazy" decoding="async"></span><span><img src="img/cornrows-box-pattern.webp" alt="" loading="lazy" decoding="async"></span><span><img src="img/red-ombre-locs-ponytail.webp" alt="" loading="lazy" decoding="async"></span><span><img src="img/short-twists-orange.webp" alt="" loading="lazy" decoding="async"></span></div></section>
+<section class="sec sec-tight">
+  <div class="price-bar"><div class="filters" role="group" aria-label="Price categories"><button type="button" class="chip" data-cat-filter="0" aria-pressed="true">Braids &amp; protective styles</button><button type="button" class="chip" data-cat-filter="1" aria-pressed="false">Locs &amp; natural hair</button><button type="button" class="chip" data-cat-filter="2" aria-pressed="false">Hair care, take-downs &amp; add-ons</button></div>
+  <label class="search"><span class="vh">Search the price list</span><input type="search" placeholder="Search, e.g. ‘knotless’ or ‘retwist’" aria-label="Search the price list" data-price-search></label></div>
+  <div class="price-cat" data-cat="0">
+    <h2 class="vh">Braids &amp; protective styles</h2>
+    <div class="price-cols"><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/curly-golden-braids.webp" alt="" loading="lazy" decoding="async"></span><h3>Boho braids</h3><span class="from">from £75</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Large</td><td>3h 20m</td><td>£75</td></tr><tr data-row><td>Medium</td><td>4h 30m</td><td>£120</td></tr><tr data-row><td>Small-medium</td><td>5h 30m</td><td>£130</td></tr><tr data-row><td>Small</td><td>6h</td><td>£150</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Box braids</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/box-braids-long.webp" alt="" loading="lazy" decoding="async"></span><h3>Box braids</h3><span class="from">from £55</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Jumbo</td><td>2h</td><td>£55</td></tr><tr data-row><td>Large</td><td>2h</td><td>£60</td></tr><tr data-row><td>Medium</td><td>3h 20m</td><td>£75</td></tr><tr data-row><td>Small-medium</td><td>4h 10m</td><td>£85</td></tr><tr data-row><td>Small</td><td>5h 30m</td><td>£130</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Knotless braids</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/knotless-medium.webp" alt="" loading="lazy" decoding="async"></span><h3>Knotless braids</h3><span class="from">from £55</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Jumbo</td><td>2h</td><td>£55</td></tr><tr data-row><td>Large</td><td>2h 30m</td><td>£60</td></tr><tr data-row><td>Medium</td><td>3h 40m</td><td>£85</td></tr><tr data-row><td>Small-medium</td><td>4h 30m</td><td>£90</td></tr><tr data-row><td>Small</td><td>6h</td><td>£140</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Fulani braids</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Fulani braids</h3><span class="from">from £65</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Large-medium</td><td>3h 10m</td><td>£65</td></tr><tr data-row><td>Medium</td><td>3h 30m</td><td>£75</td></tr><tr data-row><td>Small-medium</td><td>4h</td><td>£80</td></tr><tr data-row><td>Small</td><td>5h 10m</td><td>£100</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Senegalese twists</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Senegalese twists</h3><span class="from">from £50</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Extra large (3 rows)</td><td>2h 10m</td><td>£50</td></tr><tr data-row><td>Large (4 rows)</td><td>2h 30m</td><td>£55</td></tr><tr data-row><td>Large-medium (5 rows)</td><td>4h</td><td>£65</td></tr><tr data-row><td>Medium (6 rows)</td><td>3h 40m</td><td>£80</td></tr><tr data-row><td>Small-medium (7 rows)</td><td>5h</td><td>£90</td></tr><tr data-row><td>Small (9 rows)</td><td>6h</td><td>£130</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Feed-in cornrows</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/cornrows-star.webp" alt="" loading="lazy" decoding="async"></span><h3>Feed-in cornrows</h3><span class="from">from £40</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>4 rows</td><td>1h</td><td>£40</td></tr><tr data-row><td>6 rows</td><td>2h</td><td>£50</td></tr><tr data-row><td>8 rows</td><td>2h 10m</td><td>£55</td></tr><tr data-row><td>10+ rows</td><td>3h</td><td>£65</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Braided ponytail / pigtails</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/two-braids-back.webp" alt="" loading="lazy" decoding="async"></span><h3>Braided ponytail / pigtails</h3><span class="from">from £50</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Large</td><td>2h</td><td>£50</td></tr><tr data-row><td>Medium</td><td>3h</td><td>£55</td></tr><tr data-row><td>Small-medium</td><td>3h</td><td>£65</td></tr><tr data-row><td>Small</td><td>4h</td><td>£75</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Dutch plaits</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Dutch plaits</h3><span class="from">from £20</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Natural hair, kids</td><td>1h</td><td>£20</td></tr><tr data-row><td>Natural hair, adult</td><td>1h 20m</td><td>£30</td></tr><tr data-row><td>No hair provided</td><td>2h</td><td>£40</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Fishbone braids</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Fishbone braids</h3><span class="from">from £50</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>With extensions</td><td>3h</td><td>£50</td></tr><tr data-row><td>No extensions</td><td>3h</td><td>£50</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Children’s styles</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/kids-braids-blue-beads.webp" alt="" loading="lazy" decoding="async"></span><h3>Children’s styles</h3><span class="from">from £30</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Medium</td><td>1h 20m</td><td>£30</td></tr><tr data-row><td>Small</td><td>2h</td><td>£45</td></tr></tbody></table>
-    </div>
-  </div><div class="price-cat" data-cat>
-    <h2>Locs &amp; natural hair</h2>
-    <div class="price-group" data-group>
-      <h3>Loc retwist</h3>
+    </details></div>
+  </div><div class="price-cat" data-cat="1">
+    <h2 class="vh">Locs &amp; natural hair</h2>
+    <div class="price-cols"><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/starter-locs.webp" alt="" loading="lazy" decoding="async"></span><h3>Loc retwist</h3><span class="from">from £30</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Styling only</td><td>1h</td><td>£30</td></tr><tr data-row><td>Root only</td><td>1h</td><td>£45</td></tr><tr data-row><td>Small locs</td><td>2h 20m</td><td>£60</td></tr><tr data-row><td>With two-strand twist styling</td><td>2h</td><td>£60</td></tr><tr data-row><td>With barrel twist styling</td><td>2h</td><td>£65</td></tr><tr data-row><td>Wash &amp; retwist</td><td>2h 10m</td><td>£75</td></tr><tr data-row><td>Wash &amp; retwist, small locs</td><td>3h 20m</td><td>£90</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Loc wash</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Loc wash</h3><span class="from">from £30</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Shampoo only</td><td>30m</td><td>£30</td></tr><tr data-row><td>Detox</td><td>45m</td><td>£40</td></tr><tr data-row><td>Detox with apple cider vinegar</td><td>1h</td><td>£40</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Two-strand twists (natural hair)</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/short-twists-orange.webp" alt="" loading="lazy" decoding="async"></span><h3>Two-strand twists (natural hair)</h3><span class="from">from £25</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>High top</td><td>1h</td><td>£25</td></tr><tr data-row><td>High taper</td><td>2h</td><td>£30</td></tr><tr data-row><td>Full head / low taper</td><td>2h</td><td>£40</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Cornrows on short hair</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><span class="thumb"><img src="img/cornrows-front.webp" alt="" loading="lazy" decoding="async"></span><h3>Cornrows on short hair</h3><span class="from">from £25</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>High top</td><td>30m</td><td>£25</td></tr><tr data-row><td>Full head, large</td><td>45m</td><td>£25</td></tr><tr data-row><td>Taper</td><td>1h</td><td>£30</td></tr><tr data-row><td>Full head</td><td>1h 30m</td><td>£35</td></tr><tr data-row><td>Small</td><td>2h</td><td>£45</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Box braids on short hair</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Box braids on short hair</h3><span class="from">from £30</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>High taper</td><td>2h</td><td>£30</td></tr><tr data-row><td>Full head / low taper</td><td>2h</td><td>£35</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Fulani on natural hair</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Fulani on natural hair</h3><span class="from">from £40</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>High taper</td><td>2h 20m</td><td>£40</td></tr><tr data-row><td>Full head / low taper</td><td>2h 30m</td><td>£45</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Invisible locs</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Invisible locs</h3><span class="from">from £40</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Half head</td><td>2h</td><td>£40</td></tr><tr data-row><td>Taper</td><td>3h</td><td>£40</td></tr><tr data-row><td>Full head</td><td>3h</td><td>£45</td></tr></tbody></table>
-    </div>
-  </div><div class="price-cat" data-cat>
-    <h2>Hair care, take-downs &amp; add-ons</h2>
-    <div class="price-group" data-group>
-      <h3>Crochet</h3>
+    </details></div>
+  </div><div class="price-cat" data-cat="2">
+    <h2 class="vh">Hair care, take-downs &amp; add-ons</h2>
+    <div class="price-cols"><details class="price-group rv" data-group open>
+      <summary><h3>Crochet</h3><span class="from">from £70</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Crochet curls</td><td>3h 55m</td><td>£70</td></tr><tr data-row><td>Crochet hair, cornrow base</td><td>3h</td><td>£70</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Take-down (wash, detangle &amp; blow-dry)</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Take-down (wash, detangle &amp; blow-dry)</h3><span class="from">from £45</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Box braids, large</td><td>1h</td><td>£45</td></tr><tr data-row><td>Box braids, medium</td><td>2h</td><td>£50</td></tr><tr data-row><td>Box braids, small</td><td>3h</td><td>£55</td></tr><tr data-row><td>Faux locs, medium</td><td>2h</td><td>£50</td></tr><tr data-row><td>Faux locs, small</td><td>3h</td><td>£60</td></tr><tr data-row><td>Under-wig cornrow redo</td><td>2h</td><td>£45</td></tr><tr data-row><td>Weave removal</td><td>2h</td><td>£50</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Braids retouch</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Braids retouch</h3><span class="from">from £40</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Retouch</td><td>1h 15m</td><td>£40</td></tr><tr data-row><td>Retouch &amp; wash</td><td>2h</td><td>£50</td></tr></tbody></table>
-    </div><div class="price-group" data-group>
-      <h3>Add-ons</h3>
+    </details><details class="price-group rv" data-group open>
+      <summary><h3>Add-ons</h3><span class="from">from £2</span></summary>
       <table><thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Price</th></tr></thead>
       <tbody><tr data-row><td>Beads</td><td>1h</td><td>£2</td></tr><tr data-row><td>Waist-length extension</td><td>30m</td><td>£10</td></tr><tr data-row><td>Hair detangle</td><td>20m</td><td>£10</td></tr><tr data-row><td>Bum-length extension</td><td>1h</td><td>£15</td></tr><tr data-row><td>Home visit</td><td>1h</td><td>£20</td></tr><tr data-row><td>Knee-length extension</td><td>1h 10m</td><td>£35</td></tr></tbody></table>
-    </div>
+    </details></div>
   </div>
   <p class="empty" data-empty hidden>Nothing matches that search. Try a shorter word, or <a href="tel:+447572668502">call the salon</a>.</p>
-  <p class="note">Prices from Lorellin’s booking page. The free 20-minute hair consultation is the place to start if you’re unsure.</p>
-  <div class="row"><a class="btn" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book now</a></div>
+  <div class="price-foot"><p class="note">Prices from Lorellin’s booking page. Unsure? Start with the free 20-minute consultation.</p><a class="btn" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book now</a></div>
 </section>
 </main>
 <footer class="foot">
+  <div class="foot-top">
+    <div><p class="foot-big">36-38 Berry Street</p><p>Wolverhampton WV1 1HA, close to the city centre and a short trip from Bilston, Willenhall, Wednesfield, Codsall and Perton.</p></div>
+    <div class="row"><a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=Lorellin%20Hair%20%26%20Beauty%2036-38%20Berry%20Street%20Wolverhampton%20WV1%201HA" target="_blank" rel="noopener">Get directions</a><a class="btn btn-honey" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book now</a></div>
+  </div>
   <div class="foot-grid">
-    <div><p class="foot-brand">Lorellin</p><p>Afro hair, braids, locs and beauty on Berry Street, Wolverhampton.</p></div>
-    <div><p class="foot-h">Visit</p><p>36-38 Berry Street, Wolverhampton WV1 1HA</p><p>Tuesday to Saturday, 10am to 5pm</p></div>
-    <div><p class="foot-h">Talk to us</p><p><a href="tel:+447572668502">07572 668 502</a><br><a href="mailto:info@lorellin.uk">info@lorellin.uk</a></p>
-      <p><a href="https://www.instagram.com/lorellinuk" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@lorellinhairandbeauty1" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.facebook.com/lorellinbeauty" target="_blank" rel="noopener">Facebook</a></p></div>
+    <div><p class="foot-h">Opening hours</p><p>Tuesday to Saturday, 10am to 5pm</p></div>
+    <div><p class="foot-h">Talk to us</p><p><a href="tel:+447572668502">07572 668 502</a><br><a href="mailto:info@lorellin.uk">info@lorellin.uk</a></p></div>
+    <div><p class="foot-h">Follow</p><p><a href="https://www.instagram.com/lorellinuk" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@lorellinhairandbeauty1" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.facebook.com/lorellinbeauty" target="_blank" rel="noopener">Facebook</a></p></div>
   </div>
   <p class="foot-note">Concept by Crescendo. Photos, prices and wording are Lorellin’s own, taken from lorellin.uk.</p>
 </footer>
-<div class="dock"><a class="btn btn-block" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book an appointment</a></div>
 <script src="app.js" defer></script>
 </body>
 </html>

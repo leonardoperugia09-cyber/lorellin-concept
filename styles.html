@@ -9,44 +9,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<p class="concept">A design concept by Crescendo for Lorellin Hair &amp; Beauty. Booking links go to Lorellin’s real booking page.</p>
+<p class="concept">Design concept by Crescendo. Booking links go to Lorellin’s real booking page.</p>
 <header class="top">
   <a class="brand" href="index.html" aria-label="Lorellin, home">Lorellin</a>
-  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="styles.html" aria-current="page">Styles</a><a href="prices.html">Prices</a><a href="before-you-come.html">Before you come</a><a href="visit.html">Visit</a></nav>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="styles.html" aria-current="page">Styles</a><a href="prices.html">Prices</a><a href="before-you-come.html">Prep & care</a><a href="visit.html">Visit</a></nav>
   <a class="btn btn-sm top-book" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book now</a>
 </header>
 <main id="main">
 
-<section class="page-head"><h1>Find your style</h1><p class="lead">Tap a style to see every size with its price and time in the chair.</p></section>
+<section class="page-head"><h1 class="rv">Find your style</h1><p class="lead rv">Tap a style to see every size with its price and time in the chair.</p></section>
 <section class="sec">
   <div class="filters" role="group" aria-label="Filter styles"><button type="button" class="chip" data-filter="all" aria-pressed="true">All styles</button><button type="button" class="chip" data-filter="braids" aria-pressed="false">Braids</button><button type="button" class="chip" data-filter="cornrows" aria-pressed="false">Cornrows</button><button type="button" class="chip" data-filter="locs" aria-pressed="false">Locs</button><button type="button" class="chip" data-filter="natural" aria-pressed="false">Natural hair</button><button type="button" class="chip" data-filter="kids" aria-pressed="false">Kids</button></div>
-  <div class="grid grid-all" data-grid><button class="card" type="button" data-style="knotless" data-family="braids" aria-haspopup="dialog">
+  <div class="grid grid-all" data-grid><button class="card rv" type="button" data-style="knotless" data-family="braids" aria-haspopup="dialog">
   <span class="card-img"><img src="img/knotless-medium.webp" alt="Medium knotless braids" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Knotless braids</span><span class="card-meta">from £55 · 2h to 6h</span></span>
-</button><button class="card" type="button" data-style="boho" data-family="braids" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="boho" data-family="braids" aria-haspopup="dialog">
   <span class="card-img"><img src="img/curly-golden-braids.webp" alt="Braids with curly golden extensions" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Boho &amp; curly braids</span><span class="card-meta">from £75 · 3h 20m to 6h</span></span>
-</button><button class="card" type="button" data-style="box" data-family="braids" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="box" data-family="braids" aria-haspopup="dialog">
   <span class="card-img"><img src="img/box-braids-long.webp" alt="Long box braids" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Box braids</span><span class="card-meta">from £55 · 2h to 5h 30m</span></span>
-</button><button class="card" type="button" data-style="cornrows" data-family="cornrows" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="cornrows" data-family="cornrows" aria-haspopup="dialog">
   <span class="card-img"><img src="img/cornrows-star.webp" alt="Star pattern cornrows" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Feed-in cornrows</span><span class="card-meta">from £40 · 1h to 3h</span></span>
-</button><button class="card" type="button" data-style="cornrows-short" data-family="cornrows" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="cornrows-short" data-family="cornrows" aria-haspopup="dialog">
   <span class="card-img"><img src="img/cornrows-front.webp" alt="Cornrows on short hair" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Cornrows on short hair</span><span class="card-meta">from £25 · 30m to 2h</span></span>
-</button><button class="card" type="button" data-style="ponytails" data-family="braids" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="ponytails" data-family="braids" aria-haspopup="dialog">
   <span class="card-img"><img src="img/two-braids-back.webp" alt="Two braids back" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Braided ponytails &amp; pigtails</span><span class="card-meta">from £50 · 2h to 4h</span></span>
-</button><button class="card" type="button" data-style="locs" data-family="locs" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="locs" data-family="locs" aria-haspopup="dialog">
   <span class="card-img"><img src="img/starter-locs.webp" alt="Short starter locs" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Loc care</span><span class="card-meta">from £30 · 1h to 3h 20m</span></span>
-</button><button class="card" type="button" data-style="natural" data-family="natural" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="natural" data-family="natural" aria-haspopup="dialog">
   <span class="card-img"><img src="img/short-twists-orange.webp" alt="Short twists with orange highlights" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Natural hair &amp; twists</span><span class="card-meta">from £25 · 1h to 3h</span></span>
-</button><button class="card" type="button" data-style="kids" data-family="kids" aria-haspopup="dialog">
+</button><button class="card rv" type="button" data-style="kids" data-family="kids" aria-haspopup="dialog">
   <span class="card-img"><img src="img/kids-braids-blue-beads.webp" alt="Kids braids with blue beads" loading="lazy" decoding="async"></span>
   <span class="card-txt"><span class="card-name">Kids</span><span class="card-meta">from £20 · 1h to 2h</span></span>
 </button></div>
@@ -59,15 +60,17 @@
 <script type="application/json" id="book-url">"https://lorellin.uk/bookings/"</script>
 </main>
 <footer class="foot">
+  <div class="foot-top">
+    <div><p class="foot-big">36-38 Berry Street</p><p>Wolverhampton WV1 1HA, close to the city centre and a short trip from Bilston, Willenhall, Wednesfield, Codsall and Perton.</p></div>
+    <div class="row"><a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=Lorellin%20Hair%20%26%20Beauty%2036-38%20Berry%20Street%20Wolverhampton%20WV1%201HA" target="_blank" rel="noopener">Get directions</a><a class="btn btn-honey" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book now</a></div>
+  </div>
   <div class="foot-grid">
-    <div><p class="foot-brand">Lorellin</p><p>Afro hair, braids, locs and beauty on Berry Street, Wolverhampton.</p></div>
-    <div><p class="foot-h">Visit</p><p>36-38 Berry Street, Wolverhampton WV1 1HA</p><p>Tuesday to Saturday, 10am to 5pm</p></div>
-    <div><p class="foot-h">Talk to us</p><p><a href="tel:+447572668502">07572 668 502</a><br><a href="mailto:info@lorellin.uk">info@lorellin.uk</a></p>
-      <p><a href="https://www.instagram.com/lorellinuk" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@lorellinhairandbeauty1" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.facebook.com/lorellinbeauty" target="_blank" rel="noopener">Facebook</a></p></div>
+    <div><p class="foot-h">Opening hours</p><p>Tuesday to Saturday, 10am to 5pm</p></div>
+    <div><p class="foot-h">Talk to us</p><p><a href="tel:+447572668502">07572 668 502</a><br><a href="mailto:info@lorellin.uk">info@lorellin.uk</a></p></div>
+    <div><p class="foot-h">Follow</p><p><a href="https://www.instagram.com/lorellinuk" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@lorellinhairandbeauty1" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.facebook.com/lorellinbeauty" target="_blank" rel="noopener">Facebook</a></p></div>
   </div>
   <p class="foot-note">Concept by Crescendo. Photos, prices and wording are Lorellin’s own, taken from lorellin.uk.</p>
 </footer>
-<div class="dock"><a class="btn btn-block" href="https://lorellin.uk/bookings/" target="_blank" rel="noopener">Book an appointment</a></div>
 <script src="app.js" defer></script>
 </body>
 </html>

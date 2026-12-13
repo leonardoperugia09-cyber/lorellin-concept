@@ -50,3 +50,28 @@ if (q) q.addEventListener('input', () => {
   $$('[data-cat]').forEach((c) => { c.hidden = !$$('[data-group]', c).some((g) => !g.hidden); });
   $('[data-empty]').hidden = any;
 });
+
+// Price categories: one at a time (all show without script). Groups fold on phones.
+const catBtns = $$('[data-cat-filter]');
+const showCat = (i) => { catBtns.forEach((b) => b.setAttribute('aria-pressed', b.dataset.catFilter === i)); $$('[data-cat]').forEach((c) => { c.hidden = c.dataset.cat !== i; }); };
+if (catBtns.length) {
+  catBtns.forEach((b) => b.addEventListener('click', () => { if (q) { q.value = ''; q.dispatchEvent(new Event('input')); } showCat(b.dataset.catFilter); }));
+  showCat('0');
+  if (matchMedia('(max-width:760px)').matches) $$('[data-group]').forEach((g, i) => { if (i) g.open = false; });
+}
+// While searching, look across every category and open the matches.
+if (q && catBtns.length) q.addEventListener('input', () => {
+  if (!q.value.trim()) { showCat(catBtns.find((b) => b.getAttribute('aria-pressed') === 'true')?.dataset.catFilter || '0'); return; }
+  $$('[data-group]').forEach((g) => { if (!g.hidden) g.open = true; });
+});
+
+// Home style rail arrows.
+const rail = $('[data-rail]');
+$$('[data-rail-btn]').forEach((b) => b.addEventListener('click', () => rail.scrollBy({ left: Number(b.dataset.railBtn) * rail.clientWidth * 0.8, behavior: 'smooth' })));
+
+// Section parts rise in as they arrive, staggered.
+const rv = $$('.rv');
+if ('IntersectionObserver' in window && rv.length) {
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  rv.forEach((el) => { const sib = [...el.parentElement.children].filter((c) => c.classList.contains('rv')); el.style.setProperty('--d', `${sib.indexOf(el) * 0.08}s`); io.observe(el); });
+} else rv.forEach((el) => el.classList.add('in'));
